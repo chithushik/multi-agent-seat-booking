@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://example.org/booking.owl#">
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat1">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat2">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat3">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat4">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat5">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat6">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat7">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat8">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat9">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+<rdf:Description rdf:about="http://example.org/booking.owl#Seat10">
+<isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isAvailable>
+</rdf:Description>
+</rdf:RDF>
